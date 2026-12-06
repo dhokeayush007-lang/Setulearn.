@@ -443,4 +443,117 @@ html {
   }
 }
 </style>
+
+<style id="setulearn-final-home-design">
+/* SetuLearn: simple mint neumorphism */
+
+:root {
+  --home-bg: #f3f7f3;
+  --home-green: #16836f;
+  --home-dark: #173b35;
+  --home-muted: #526b63;
+  --home-shadow: #d5e1d9;
+}
+
+body {
+  background: var(--home-bg) !important;
+  color: var(--home-dark) !important;
+}
+
+/* First screen */
+.hero {
+  background: var(--home-bg) !important;
+  color: var(--home-dark) !important;
+  padding: 42px 0 35px !important;
+}
+
+.hero h1 {
+  color: var(--home-dark) !important;
+  font-size: clamp(36px, 6vw, 54px) !important;
+  line-height: 1.16 !important;
+  letter-spacing: -1.2px;
+  font-weight: 750;
+}
+
+.hero p {
+  color: var(--home-muted) !important;
+  font-size: 16px !important;
+  line-height: 1.75 !important;
+  max-width: 650px;
+}
+
+/* Small labels */
+.hero .eyebrow {
+  color: var(--home-green) !important;
+  background: #e0f1e9 !important;
+  border-radius: 30px;
+  padding: 9px 15px;
+}
+
+/* Buttons */
+.hero a,
+.hero button,
+.hero .btn {
+  border-radius: 14px !important;
+  font-weight: 650 !important;
+  transition: transform .2s ease;
+}
+
+.hero a:hover,
+.hero button:hover,
+.hero .btn:hover {
+  transform: translateY(-2px);
+}
+
+.hero .primary,
+.hero .btn.primary {
+  background: var(--home-green) !important;
+  color: white !important;
+  border: none !important;
+  box-shadow: 0 5px 13px #16836f30 !important;
+}
+
+.hero .secondary,
+.hero .btn.secondary {
+  background: var(--home-bg) !important;
+  color: var(--home-green) !important;
+  border: 1px solid #dce8df !important;
+}
+
+/* Feature cards */
+.hero .stat,
+.hero .hero-card {
+  background: var(--home-bg) !important;
+  border: 1px solid #e3ebe5 !important;
+  border-radius: 20px !important;
+  box-shadow: 5px 5px 12px var(--home-shadow),
+              -5px -5px 12px #ffffff !important;
+  padding: 18px !important;
+}
+
+.hero .stat b,
+.hero .stat strong {
+  color: var(--home-green) !important;
+}
+
+.hero .stat span,
+.hero .hero-card p {
+  color: var(--home-muted) !important;
+}
+
+/* Keep mobile layout neat */
+@media (max-width: 600px) {
+  .hero {
+    padding: 30px 0 !important;
+  }
+
+  .hero h1 {
+    font-size: 37px !important;
+  }
+
+  .hero p {
+    font-size: 14px !important;
+  }
+}
+</style>
 </body></html>
