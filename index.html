@@ -258,4 +258,189 @@ $("resetQuiz").onclick=()=>{renderQuiz();$("scoreBadge").textContent=tr("Score: 
 $("resetProgress").onclick=()=>{if(!confirm(tr("Reset all saved learning progress and study cards on this browser?")))return;state.completed=[];state.bestQuiz=null;state.cards=[];persist();renderLessons();renderCards();renderProgress();renderQuiz();$("scoreBadge").textContent=tr("Score: — / 12");$("quizFeedback").textContent="";toast("Your progress has been reset.")};
 load();renderLessons();renderCards();renderQuiz();renderProgress();translatePage();
 </script>
+
+<style id="setulearn-neumorphic">
+/* SetuLearn Neumorphic Design */
+:root {
+  --neo-bg: #eaf0f8;
+  --neo-light: #ffffff;
+  --neo-shadow: #c5cedb;
+  --neo-blue: #4776e6;
+  --neo-dark: #263653;
+  --neo-text: #26364d;
+}
+
+body {
+  background: var(--neo-bg) !important;
+  color: var(--neo-text);
+  font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+/* Header */
+header {
+  background: var(--neo-bg) !important;
+  color: var(--neo-dark) !important;
+  box-shadow: 5px 5px 12px var(--neo-shadow),
+              -5px -5px 12px var(--neo-light);
+  border-bottom: none !important;
+}
+
+/* Hero section */
+.hero {
+  background: linear-gradient(145deg, #eaf0f8, #dce7f7) !important;
+  color: var(--neo-dark) !important;
+  border-radius: 0 0 32px 32px;
+  padding: 65px 25px !important;
+}
+
+/* Main content */
+main {
+  background: var(--neo-bg);
+}
+
+.section {
+  background: var(--neo-bg);
+  border-radius: 24px;
+  margin: 25px auto;
+}
+
+/* Cards and workspace */
+.workspace,
+.quizbox,
+.card,
+.lesson-card,
+.flashcard,
+.progress-card,
+.progress-grid > *,
+.section-card {
+  background: var(--neo-bg) !important;
+  border: none !important;
+  border-radius: 22px !important;
+  box-shadow: 7px 7px 15px var(--neo-shadow),
+              -7px -7px 15px var(--neo-light) !important;
+  padding: 22px;
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+
+.workspace:hover,
+.quizbox:hover,
+.card:hover,
+.lesson-card:hover,
+.flashcard:hover {
+  transform: translateY(-3px);
+  box-shadow: 9px 9px 18px var(--neo-shadow),
+              -9px -9px 18px var(--neo-light) !important;
+}
+
+/* Buttons */
+button,
+.btn,
+input[type="submit"] {
+  background: var(--neo-bg) !important;
+  color: var(--neo-blue) !important;
+  border: none !important;
+  border-radius: 14px !important;
+  padding: 12px 20px;
+  font-weight: 600;
+  box-shadow: 5px 5px 10px var(--neo-shadow),
+              -5px -5px 10px var(--neo-light);
+  transition: all .2s ease;
+  cursor: pointer;
+}
+
+button:hover,
+.btn:hover,
+input[type="submit"]:hover {
+  color: #244fbd !important;
+  transform: translateY(-2px);
+}
+
+button:active,
+.btn:active {
+  box-shadow: inset 4px 4px 8px var(--neo-shadow),
+              inset -4px -4px 8px var(--neo-light);
+  transform: scale(.98);
+}
+
+/* Input fields */
+input,
+textarea,
+select {
+  background: var(--neo-bg) !important;
+  color: var(--neo-dark) !important;
+  border: none !important;
+  border-radius: 13px !important;
+  padding: 13px 15px !important;
+  box-shadow: inset 4px 4px 8px var(--neo-shadow),
+              inset -4px -4px 8px var(--neo-light) !important;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  box-shadow: inset 2px 2px 5px var(--neo-shadow),
+              inset -2px -2px 5px var(--neo-light),
+              0 0 0 2px #91b2ff !important;
+}
+
+/* Headings */
+h1, h2, h3, h4 {
+  color: var(--neo-dark);
+  letter-spacing: -.4px;
+}
+
+/* Links */
+a {
+  color: var(--neo-blue);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #dce6f3 !important;
+  color: var(--neo-dark) !important;
+  border-radius: 25px 25px 0 0;
+  box-shadow: 0 -5px 15px var(--neo-shadow);
+}
+
+/* Modal */
+.modal {
+  backdrop-filter: blur(8px);
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile responsive */
+@media (max-width: 600px) {
+  .hero {
+    padding: 45px 18px !important;
+  }
+
+  main {
+    padding: 30px 15px !important;
+  }
+
+  .workspace,
+  .quizbox,
+  .card,
+  .lesson-card,
+  .flashcard {
+    padding: 17px;
+    border-radius: 18px !important;
+  }
+
+  button,
+  .btn {
+    max-width: 100%;
+  }
+}
+</style>
 </body></html>
