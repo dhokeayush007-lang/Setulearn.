@@ -17,6 +17,360 @@ footer{background:#123b35;color:#d1e4dc;padding:30px 0}.footer-inner{display:fle
 .modal{position:fixed;inset:0;z-index:50;background:#0c2823a8;display:none;align-items:center;justify-content:center;padding:18px}.modal.show{display:flex}.modal-card{background:white;border-radius:22px;padding:25px;max-width:560px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 25px 80px #061b17aa}.modal-head{display:flex;justify-content:space-between;gap:15px}.modal-close{border:0;background:#edf3ef;border-radius:9px;width:34px;height:34px;font-size:20px;cursor:pointer}.modal h3{font-size:24px;margin:6px 0 12px}.modal-body{color:var(--muted);font-size:14px;line-height:1.8}.formula{background:#eff8f2;border:1px solid #d5eadc;border-radius:12px;padding:13px;color:var(--green);font-size:13px;font-weight:800;margin:17px 0}.tags{display:flex;gap:7px;flex-wrap:wrap}.tag{background:#e8f5ed;color:var(--green);padding:7px 10px;border-radius:99px;font-size:11px;font-weight:750}.modal-actions{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line)}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#123b35;color:white;padding:12px 17px;border-radius:12px;font-size:12px;opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow)}.toast.show{opacity:1;transform:translate(-50%,0)}.large-text{font-size:18px}.contrast{--cream:#fff;--ink:#000;--muted:#222;--line:#000;--green:#075b43}.contrast .info-card,.contrast .user-card,.contrast .lesson-card,.contrast .panel{border:2px solid #000;box-shadow:none}
 @media(max-width:850px){.links{display:none}.menu{display:block}.hero-grid{grid-template-columns:1fr}.hero-card{max-width:430px;transform:none}.grid4{grid-template-columns:repeat(2,1fr)}.lesson-grid{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:600px){.wrap{width:min(100% - 28px,1120px)}.nav{min-height:64px}.tools select{max-width:112px}.toolbtn{padding:8px}.hero{padding:54px 0 42px}.hero h1{letter-spacing:-1.8px}.stats{grid-template-columns:repeat(2,1fr)}main{padding:48px 0}.section{margin-bottom:58px}.grid3,.lesson-grid,.workspace{grid-template-columns:1fr}.grid4{gap:9px}.user-card{padding:14px}.options{grid-template-columns:1fr}.progress-grid{grid-template-columns:1fr}.footer-inner{display:block}.footer-inner p{max-width:100%}.modal-actions{align-items:flex-start;flex-direction:column}}
+
+/* =========================================
+   SETULEARN — WARM NOTEBOOK DESIGN
+   ========================================= */
+
+:root {
+  --ink: #243d32;
+  --muted: #718076;
+  --green: #47775b;
+  --mint: #e5eee2;
+  --cream: #f7f3e9;
+  --line: #e8e1d3;
+  --white: #fffdf8;
+  --gold: #d8ad63;
+  --shadow: 0 12px 32px rgba(49, 66, 48, .08);
+}
+
+body {
+  background: #f7f3e9;
+  color: #243d32;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+/* Header */
+header {
+  background: rgba(250, 247, 239, .94);
+  border-bottom: 1px solid #e8e1d3;
+}
+
+.brand {
+  font-size: 20px;
+  color: #294b38;
+}
+
+.logo {
+  background: #47775b;
+  border-radius: 12px;
+  box-shadow: 0 5px 14px rgba(71, 119, 91, .2);
+}
+
+.links {
+  color: #68786c;
+}
+
+.links a:hover {
+  color: #47775b;
+}
+
+.tools select,
+.toolbtn {
+  background: #fffdf8;
+  border-color: #e5dfd2;
+  border-radius: 12px;
+}
+
+/* Hero section */
+.hero {
+  background:
+    radial-gradient(circle at 90% 20%, #dce9d8 0, transparent 30%),
+    linear-gradient(135deg, #f7f3e9, #f1f0e5);
+  color: #243d32;
+  padding: 75px 0 65px;
+}
+
+.hero:after {
+  border-color: #7e9a7625;
+  box-shadow:
+    0 0 0 35px #7e9a7610,
+    0 0 0 70px #7e9a7608;
+}
+
+.eyebrow {
+  background: #e5eee2;
+  border: 1px solid #d3e1d0;
+  color: #47775b;
+}
+
+.hero h1 {
+  color: #294b38;
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  letter-spacing: -1.8px;
+}
+
+.hero p {
+  color: #68786c;
+}
+
+.primary {
+  background: #47775b;
+  color: white;
+}
+
+.primary:hover {
+  background: #365e47;
+}
+
+.secondary {
+  background: #fffdf8;
+  border: 1px solid #d9dfd2;
+  color: #365e47;
+}
+
+.secondary:hover {
+  background: #e5eee2;
+}
+
+/* Learning preview card */
+.hero-card {
+  background: #fffdf8;
+  border: 1px solid #e9e2d5;
+  border-radius: 25px;
+  box-shadow: 0 18px 45px rgba(49, 66, 48, .12);
+  transform: rotate(0deg);
+  position: relative;
+}
+
+.hero-card:before {
+  content: "✦";
+  position: absolute;
+  right: 24px;
+  top: 75px;
+  font-size: 22px;
+  color: #d8ad63;
+}
+
+.hero-emoji {
+  font-size: 42px;
+}
+
+.progressline {
+  background: #e9eee4;
+}
+
+.progressline span {
+  background: #789b72;
+}
+
+/* Hero statistics */
+.stat {
+  background: #fffdf8;
+  border: 1px solid #e8e1d3;
+  box-shadow: 0 5px 16px rgba(49, 66, 48, .04);
+}
+
+.stat b {
+  color: #47775b;
+  font-size: 19px;
+}
+
+.stat span {
+  color: #718076;
+}
+
+/* Main sections */
+main {
+  background: #f7f3e9;
+}
+
+.section h2 {
+  color: #294b38;
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -.7px;
+}
+
+.kicker {
+  color: #78916d;
+}
+
+.section-head p {
+  color: #718076;
+}
+
+/* Cards */
+.info-card,
+.user-card,
+.lesson-card,
+.panel {
+  background: #fffdf8;
+  border: 1px solid #e8e1d3;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px rgba(49, 66, 48, .045);
+}
+
+.info-card:hover,
+.user-card:hover {
+  border-color: #c6d6c0;
+  box-shadow: var(--shadow);
+}
+
+.info-card .num {
+  color: #78916d;
+}
+
+.lesson-card {
+  transition: transform .22s ease, box-shadow .22s ease;
+}
+
+.lesson-card:hover {
+  border-color: #a9c4a2;
+  box-shadow: 0 15px 30px rgba(49, 66, 48, .10);
+}
+
+.lesson-color {
+  background: linear-gradient(90deg, #47775b, #c0d2a9);
+}
+
+.lesson-meta,
+.open {
+  color: #47775b;
+}
+
+/* Study desk */
+.field {
+  background: #fbfaf5;
+  border-color: #e5dfd2;
+  border-radius: 12px;
+}
+
+.field:focus {
+  border-color: #789b72;
+  box-shadow: 0 0 0 3px #789b721c;
+}
+
+.btn-green {
+  background: #47775b;
+  color: white;
+}
+
+.btn-green:hover {
+  background: #365e47;
+}
+
+.btn-dark {
+  background: #294b38;
+  color: white;
+}
+
+.btn-light {
+  background: #edf2e8;
+  color: #47775b;
+  border: 1px solid #dce6d7;
+}
+
+.output {
+  background: #f6f7ef;
+  border-color: #d9e3d2;
+  color: #365244;
+}
+
+.flashcard {
+  background: #fffdf8;
+  border-color: #e8e1d3;
+}
+
+/* Quiz */
+.score {
+  background: #e5eee2;
+  color: #47775b;
+}
+
+.option {
+  background: #fffdf8;
+  border-color: #e8e1d3;
+}
+
+.option:has(input:checked) {
+  background: #edf3e9;
+  border-color: #789b72;
+}
+
+/* Progress */
+.progress-stat {
+  background: #f3f4e9;
+  border: 1px solid #e8e7d8;
+  border-radius: 17px;
+}
+
+.progress-stat b {
+  color: #47775b;
+}
+
+/* Footer */
+footer {
+  background: #294b38;
+  color: #e3eadf;
+}
+
+.footer-inner strong {
+  color: #fffdf8;
+}
+
+/* Lesson popup */
+.modal-card {
+  background: #fffdf8;
+  border: 1px solid #e8e1d3;
+  border-radius: 23px;
+}
+
+.modal-close {
+  background: #edf2e8;
+  color: #365e47;
+}
+
+.formula {
+  background: #edf3e9;
+  border-color: #dce6d7;
+  color: #47775b;
+}
+
+.tag {
+  background: #e5eee2;
+  color: #47775b;
+}
+
+/* Toast message */
+.toast {
+  background: #294b38;
+}
+
+/* Softer rounded buttons */
+.btn {
+  border-radius: 13px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn:hover {
+  box-shadow: 0 6px 15px rgba(49, 66, 48, .10);
+}
+
+/* Mobile adjustments */
+@media (max-width: 600px) {
+  .hero {
+    padding: 52px 0 43px;
+  }
+
+  .hero h1 {
+    letter-spacing: -1px;
+    line-height: 1.12;
+  }
+
+  .hero-card {
+    border-radius: 21px;
+  }
+
+  .stat {
+    padding: 13px;
+  }
+
+  .section h2 {
+    line-height: 1.2;
+  }
+ }
+ 
 </style>
 </head>
 <body>
