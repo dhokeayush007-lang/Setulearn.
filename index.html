@@ -639,6 +639,48 @@ footer {
     box-shadow: 3px 4px 0 #e9e5d9;
   }
    }
+ 
+/* FIX: NOTEBOOK ILLUSTRATION POSITION */
+
+.hero-card {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-card:after {
+  display: block;
+  content: "";
+  position: absolute;
+  top: 68px;
+  right: 18px;
+  bottom: auto;
+  width: 48px;
+  height: 30px;
+  border: 2px solid #78916d;
+  border-radius: 5px 10px 5px 10px;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 48%,
+      #78916d 49%,
+      #78916d 51%,
+      transparent 52%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 6px,
+      #dce6d7 7px 8px
+    );
+  opacity: .55;
+  transform: rotate(5deg);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.card-foot {
+  position: relative;
+  z-index: 3;
+}
    
 </style>
 </head>
