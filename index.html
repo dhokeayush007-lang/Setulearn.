@@ -681,7 +681,17 @@ footer {
   position: relative;
   z-index: 3;
 }
-   
+/* Fix: remove notebook decoration overlapping the progress text */
+.hero-card:after {
+  display: none !important;
+}
+
+/* Keep the learning card content neatly positioned */
+.hero-card .progressline,
+.hero-card .card-foot {
+  position: relative;
+  z-index: 2;
+}  
 </style>
 </head>
 <body>
