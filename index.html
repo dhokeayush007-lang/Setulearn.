@@ -371,6 +371,275 @@ footer {
   }
  }
  
+/* =====================================
+   SETULEARN — ILLUSTRATED NOTEBOOK LAYER
+   ===================================== */
+
+/* Soft paper texture */
+body {
+  background-color: #f7f3e9;
+  background-image:
+    repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 39px,
+      rgba(113, 128, 118, .035) 40px
+    );
+}
+
+/* Decorative hero illustration */
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 90% 15%, #dce9d8 0, transparent 28%),
+    linear-gradient(135deg, #f7f3e9, #edf2e8);
+}
+
+.hero:before {
+  content: "❧";
+  position: absolute;
+  top: 10px;
+  right: 5%;
+  color: #9caf91;
+  opacity: .32;
+  font-size: 125px;
+  transform: rotate(-22deg);
+  pointer-events: none;
+}
+
+.hero:after {
+  border-color: #78916d35;
+  box-shadow:
+    0 0 0 35px #78916d10,
+    0 0 0 70px #78916d08;
+}
+
+.hero-grid {
+  position: relative;
+  z-index: 2;
+}
+
+/* Small hand-drawn style badge */
+.eyebrow {
+  box-shadow: 3px 4px 0 #dce7d6;
+  letter-spacing: .3px;
+}
+
+/* Illustrated learning book */
+.hero-card {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #e6dfd1;
+  background: #fffdf8;
+  box-shadow: 5px 8px 0 #e4e8dc, 0 15px 35px #294b3815;
+}
+
+.hero-card:after {
+  content: "";
+  position: absolute;
+  right: 22px;
+  bottom: 20px;
+  width: 72px;
+  height: 43px;
+  border: 2px solid #78916d;
+  border-radius: 5px 12px 5px 12px;
+  background:
+    linear-gradient(
+      90deg,
+      transparent 48%,
+      #78916d 49%,
+      #78916d 51%,
+      transparent 52%
+    ),
+    repeating-linear-gradient(
+      0deg,
+      transparent 0 8px,
+      #dce6d7 9px 10px
+    );
+  opacity: .65;
+  transform: rotate(-7deg);
+  pointer-events: none;
+}
+
+.hero-card > * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero-emoji {
+  display: inline-block;
+  padding: 10px;
+  background: #edf2e8;
+  border-radius: 18px;
+  transform: rotate(-4deg);
+}
+
+/* Little decorative marks around sections */
+.section-head:after {
+  content: "✳  ❧";
+  display: block;
+  margin-top: 15px;
+  color: #91a681;
+  font-size: 22px;
+  letter-spacing: 8px;
+  opacity: .8;
+}
+
+/* Cards like paper notes */
+.info-card,
+.user-card,
+.lesson-card,
+.panel {
+  position: relative;
+  border-radius: 19px;
+  box-shadow: 4px 5px 0 #e9e5d9, 0 8px 20px #294b3809;
+}
+
+.info-card {
+  border-top: 3px solid #b7c9a9;
+}
+
+.info-card:after {
+  content: "✦";
+  position: absolute;
+  top: 15px;
+  right: 17px;
+  color: #d5b36f;
+  font-size: 18px;
+}
+
+.user-card:nth-child(odd) {
+  transform: rotate(-.5deg);
+}
+
+.user-card:nth-child(even) {
+  transform: rotate(.5deg);
+}
+
+.user-card .emoji {
+  display: inline-grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  background: #edf2e8;
+  border-radius: 15px;
+}
+
+/* Lesson guide cards */
+.lesson-card {
+  background: #fffdf8;
+  border: 1px solid #e8e1d3;
+}
+
+.lesson-card:nth-child(3n + 1) {
+  box-shadow: 4px 5px 0 #e7eadc;
+}
+
+.lesson-card:nth-child(3n + 2) {
+  box-shadow: 4px 5px 0 #eee5d7;
+}
+
+.lesson-card:nth-child(3n) {
+  box-shadow: 4px 5px 0 #e1e9e0;
+}
+
+.lesson-color {
+  height: 7px;
+  background: linear-gradient(90deg, #78916d, #d5b36f, #b7c9a9);
+}
+
+/* Study desk looks like a notebook */
+.panel {
+  border: 1px solid #e8e1d3;
+  background:
+    repeating-linear-gradient(
+      0deg,
+      #fffdf8,
+      #fffdf8 34px,
+      #f1f0e7 35px
+    );
+}
+
+.panel h3 {
+  color: #365e47;
+}
+
+.field {
+  background: #fffef9;
+  border: 1px solid #e2ddcf;
+}
+
+.output {
+  background: #f5f6ed;
+  border: 1px dashed #b9c9ad;
+}
+
+/* Quiz answer cards */
+.option {
+  background: #fffdf8;
+  border-radius: 12px;
+  transition: .2s ease;
+}
+
+.option:has(input:checked) {
+  background: #edf3e9;
+  box-shadow: 2px 3px 0 #dce6d7;
+}
+
+/* Progress cards */
+.progress-stat {
+  background: #f2f3e9;
+  border: 1px dashed #cbd5bd;
+  box-shadow: 3px 4px 0 #e5e8dc;
+}
+
+/* Buttons */
+.btn {
+  box-shadow: 0 4px 0 rgba(41, 75, 56, .08);
+}
+
+.btn:active {
+  transform: translateY(2px);
+  box-shadow: none;
+}
+
+/* Decorative footer */
+footer {
+  background:
+    radial-gradient(circle at 90% 20%, #52745b, transparent 35%),
+    #294b38;
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .hero:before {
+    top: 0;
+    right: -25px;
+    font-size: 95px;
+  }
+
+  .hero-card {
+    margin-top: 8px;
+  }
+
+  .user-card:nth-child(odd),
+  .user-card:nth-child(even) {
+    transform: none;
+  }
+
+  .section-head:after {
+    margin-top: 12px;
+  }
+
+  .info-card,
+  .user-card,
+  .lesson-card,
+  .panel {
+    box-shadow: 3px 4px 0 #e9e5d9;
+  }
+   }
+   
 </style>
 </head>
 <body>
